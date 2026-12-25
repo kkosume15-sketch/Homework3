@@ -28,7 +28,13 @@ public class Main {
         short number5 = -159;
         short number6 = 27897;
         int number7 = 67;
-
+        System.out.println(number1);
+        System.out.println(number2);
+        System.out.println(number3);
+        System.out.println(number4);
+        System.out.println(number5);
+        System.out.println(number6);
+        System.out.println(number7);
 
         // Задание 3. Распределение бумаги
 
